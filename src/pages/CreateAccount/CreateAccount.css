@@ -1,0 +1,185 @@
+.create-account
+.create-account-container,
+.create-account-container-end,
+.create-account-form-control,
+.create-account-form-options {
+    display: flex;
+}
+
+.create-account {
+    /* height: 100vh; */
+    justify-content: center;
+    align-items: start;
+    padding: 88px 324px;
+}
+
+.create-account-container {
+    width: 100%;
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+
+    padding: 32px 32px;
+    border: 3px solid var(--gray-200);
+    border-radius: 16px;
+
+    gap: 40px;
+
+    position: relative;
+    overflow: hidden; 
+}
+
+.glow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform-origin: center;
+
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+
+    background: radial-gradient(
+        ellipse at center,
+        rgba(213, 255, 110, 0.6),
+        rgba(213, 255, 110, 0)
+    );
+
+    filter: blur(56px);
+    pointer-events: none;
+
+    transition:
+        transform 1.4s cubic-bezier(.22,.61,.36,1),
+        opacity 1.2s ease;
+}
+
+.glow-a {
+    transform: translate(-280%, 40%);
+    opacity: 1;
+}
+
+.create-account-container > h1 {
+    color: var(--gray-100);
+}
+
+.create-account-container > h1 {
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.create-account-container-end {
+    width: 100%;
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    gap: 24px;
+}
+
+.create-account-form-control {
+    width: 100%;
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+
+    gap: 8px;
+}
+
+.create-account-form-control > p {
+    color: var(--gray-100);
+
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.input-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.input-icon {
+    position: absolute;
+    right: 24px;
+    top: 50%;
+    transform: translateY(-50%);
+    /* pointer-events: none; */
+}
+
+.create-account-form-control > .input-wrapper > input {
+    font-family: var(--inter);
+    background-color: rgba(255, 255, 255, 0.00);
+    color: var(--gray-100);
+
+    width: 100%;
+    height: 56px;
+
+    font-size: 16px;
+    font-weight: 400;
+
+    outline: none;
+    padding: 24px;
+    border: 2px solid var(--gray-100);
+    border-radius: 10px;
+
+    transition: all 0.48s ease-in-out;
+}
+
+.create-account-form-control > .input-wrapper > input:focus {
+    border: 2px solid var(--light-green-500);
+
+    transition: all 0.48s ease-in-out;
+}
+
+.create-account-form-control > .input-wrapper > input::placeholder {
+    color: var(--gray-200);
+}
+
+.create-account-form-options {
+    width: 100%;
+
+    justify-content: start;
+    align-items: center;
+
+    gap: 8px;
+}
+
+.create-account-form-options > p {
+    color: var(--gray-100);
+
+    font-size: 18px;
+    font-weight: 500;
+
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.create-account-container-end > button {
+    background-color: var(--light-green-500);
+    color: var(--gray-900);
+
+    width: 100%;
+    height: 64px;
+
+    font-size: 18px;
+    font-weight: 500;
+
+    border-radius: 10px;
+
+    transition: all 0.48s ease-in-out;
+}
+
+.create-account-container-end > button:hover {
+    background-color: var(--gray-100);
+    color: var(--gray-200);
+
+    transition: all 0.48s ease-in-out;
+}
+
+.disabled {
+    cursor: not-allowed;
+    pointer-events: none;
+    opacity: 0.16;
+}

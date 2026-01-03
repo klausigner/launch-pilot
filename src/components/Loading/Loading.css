@@ -1,0 +1,101 @@
+.loading,
+.loading-container,
+.loading-bar-container {
+    display: flex;
+}
+
+.loading {
+    background-color: var(--dark-green-500);
+
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+    overflow: hidden; 
+}
+
+.loading > img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+}
+
+.glow-l {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    width: 1000px;
+    height: 1000px;
+    border-radius: 50%;
+
+    background: radial-gradient(
+        ellipse at center,
+        rgba(213, 255, 110, 0.6),
+        rgba(213, 255, 110, 0)
+    );
+
+    filter: blur(88px);
+    pointer-events: none;
+
+    transition:
+        transform 1.4s cubic-bezier(.22,.61,.36,1),
+        opacity 1.2s ease;
+}
+
+.glow-l-a {
+    transform: translate(-50%, -50%) translate(0%, -60%);
+    opacity: 1;
+}
+
+.loading-container {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    gap: 32px;
+
+    z-index: 1;
+}
+
+.loading-container > h1 {
+    color: var(--gray-150);
+    font-size: 40px;
+    font-weight: 700;
+
+    text-align: center;
+}
+
+.loading-bar-container {
+    background-color: var(--gray-100);
+    width: 400px;
+    height: 8px;
+
+    justify-content: left;
+    align-items: center;
+
+    border-radius: 24px;
+    overflow: hidden;
+}
+
+.loading-bar {
+    background-color: var(--light-green-500); 
+
+    width: 0%;
+    height: 100%;
+
+    animation: load 5s ease 0.5s forwards;
+}
+
+@keyframes load {
+    from {
+        width: 0%;
+    }
+
+    to {
+        width: 100%;
+    }
+}

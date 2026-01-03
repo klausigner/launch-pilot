@@ -1,0 +1,23 @@
+.logoWrapper {
+  background-color: var(--dark-green-500);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.logoWrapper img {
+  width: 48px;
+  height: 48px;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
